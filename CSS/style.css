@@ -1,0 +1,909 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    /* display: flex;
+    row-gap: 100px; */
+}
+
+/* Start of Navbar style */
+.Navbar {
+    background-color: rgb(129, 200, 196);
+    position: fixed;
+    width: 100%;
+    z-index: 99999999;
+    border: 0.5px solid rgb(7, 63, 63);
+}
+
+.Navbar .container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.Navbar .container ul {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    font-size: 18px;
+}
+
+.Navbar .container a {
+    text-decoration: none;
+    color: #000;
+    padding: 5px 0;
+    transition: all 0.3s;
+}
+
+.Navbar .container a:hover {
+    /* transform: scale(1.04); */
+    color: #0c6a4b;
+    /* font-weight: 600; */
+}
+
+.Navbar .logo {
+    font-size: 28px;
+}
+
+/* End of Navbar style */
+
+/* ------------------------------------------------------------------------------------ */
+
+/* Start of Hero section */
+
+/* .header-section{
+    display: flex;
+    row-gap: 50px;
+} */
+
+.Hero {
+    height: 110vh;
+    /* background-color: rgb(147, 28, 28); */
+}
+
+.logo i {
+    color: rgb(16, 100, 86);
+}
+
+.Hero .container {
+    /* background-color: aqua; */
+    /* margin-top: 50px; */
+    padding: 130px 0;
+    display: flex;
+    gap: 30px;
+}
+
+.Hero .container .Hero-img img {
+    width: 98%;
+    border: 2px solid silver;
+    border-radius: 10%;
+}
+
+.Hero .container .Hero-img {
+    /* background-color: aquamarine; */
+    position: relative;
+    width: 50%;
+    text-align: center;
+}
+
+.Hero .container .Hero-img .off {
+    position: absolute;
+    top: 50px;
+    left: 70px;
+    background-color: rgb(62, 159, 143);
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.Hero .container .status {
+    display: flex;
+    gap: 20px;
+}
+
+.Hero .container .Hero-text {
+    /* background-color: brown; */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Hero .container .Hero-text .status p {
+    background-color: rgb(75, 185, 167);
+    font-size: 18px;
+    padding: 2px 15px;
+    border: 3px;
+    border-radius: 20px;
+}
+
+.Hero-text .product-info span {
+    color: rgb(75, 185, 167);
+}
+
+.Hero .container .Hero-text .product-info h1 {
+    font-size: 42px;
+}
+
+.Hero .container .Hero-text .product-info .description {
+    line-height: 28px;
+    padding: 20px 0;
+    font-size: 19px;
+}
+
+.Hero .container .Hero-text .product-info .price {
+    padding: 20px 0;
+    font-size: 40px;
+    display: flex;
+}
+
+.product-info .price span {
+    font-size: 25px;
+    padding: 0 0px;
+    color: rgb(43, 161, 122);
+    text-decoration: line-through;
+}
+
+.product-info .price h3 {
+    font-size: 15px;
+    background-color: rgba(244, 140, 140, 0.345);
+    color: rgb(221, 50, 50);
+    border-radius: 15px;
+    padding: 7px;
+    margin: 10px;
+}
+
+.Hero-text button {
+    padding: 12px;
+    font-size: 25px;
+    border-radius: 40px;
+    transition: all 0.5s;
+}
+
+.Hero-text button:hover {
+    transform: scale(1.05);
+}
+
+.Hero-text .cart {
+    background-color: rgb(16, 100, 86);
+    color: white;
+    border: solid white;
+    flex-grow: 1;
+}
+
+.Hero-text .wishlist {
+    background-color: #fff;
+    color: #000;
+    border: solid rgb(16, 100, 86);
+    flex-grow: 1;
+}
+
+/* End of Hero section */
+/* ------------------------------------------------------------------------------------ */
+/* Start of Specifications section */
+
+.Specifications {
+    background-color: rgb(207, 238, 237);
+    padding: 100px 0;
+}
+
+.Specifications .text,
+.rating .text,
+.related-product .text {
+    text-align: center;
+    /* background-color: red; */
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.Specifications .text span,
+.rating .text span,
+.related-product .text span {
+    color: rgb(38, 142, 137);
+}
+
+.Specifications .container .cards {
+    width: 100%;
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    /* background-color: #000; */
+}
+
+/* .cards .card .card-text{
+    padding: 0 0 10px 0;
+    background-color: red;
+} */
+
+.Specifications .container .cards .card {
+    background-color: #e7fdfa;
+    width: calc(100% / 3 - 30px);
+    padding: 65px 25px;
+    border-radius: 20px;
+    position: relative;
+    transition: all 0.5s;
+}
+
+.cards .card .camera {
+    position: absolute;
+    top: 20px;
+    left: 35px;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    color: rgb(55, 148, 182);
+    background-color: rgb(200, 233, 245);
+}
+
+.cards .card .display {
+    color: rgb(131, 33, 201);
+    background-color: rgb(235, 212, 251);
+}
+
+.cards .card .storage {
+    color: #fff;
+    background-color: rgb(216, 240, 252);
+}
+
+.cards .card .photo {
+    color: #40914c;
+    background-color: rgb(170, 243, 197);
+}
+
+.cards .card .software {
+    color: #414241;
+    background-color: rgb(195, 195, 195);
+}
+
+.cards .card .performance {
+    color: red;
+    background-color: rgb(236, 172, 172);
+}
+
+.cards .card h3 {
+    font-size: 15px;
+    text-align: left;
+    color: rgb(55, 148, 182);
+    padding: 20px 5px 15px 0;
+}
+
+.cards .display-card h3 {
+    color: rgb(131, 33, 201);
+
+}
+
+.cards .storage-card h3 {
+    color: rgb(158, 198, 226);
+
+}
+
+.cards .photo-card h3 {
+    color: #40914c;
+}
+
+.cards .software-card h3 {
+    color: #494948;
+}
+
+.cards .performance-card h3 {
+    color: red;
+}
+
+.cards .card h4 {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: left;
+    color: #000;
+    padding: 0 5px 15px 0;
+
+}
+
+.cards .card p {
+    line-height: 1.6;
+    font-size: 16px;
+    color: #000;
+    padding: 0 5px 15px 0;
+
+
+}
+
+.cards .card h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #065e45;
+    padding: 15px 5px 15px 0;
+}
+
+.cards .card .text-cont p {
+    line-height: 0;
+    font-size: 14px;
+}
+
+.Specifications .cards .card:hover {
+    transform: translateY(-10px);
+}
+
+.Specifications .sug-text {
+    /* width: 98%; */
+    /* padding: px; */
+    background-color: rgb(88, 137, 127);
+    display: flex;
+    border-radius: 30px;
+}
+
+.Specifications .container .sug-text .left-box {
+    width: 75%;
+    line-height: 1.6;
+    padding: 30px;
+
+}
+
+.Specifications .container .sug-text .left-box p {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(164, 231, 208);
+}
+
+.Specifications .container .sug-text .left-box h2 {
+    font-size: 30px;
+    color: white;
+}
+
+.Specifications .sug-text .right-box {
+    width: 25%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.Specifications .sug-text button {
+    border: solid 1.5px green;
+    border-radius: 40px;
+    padding: 15px 20px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.Specifications .sug-text .layer button:hover {
+    background-color: #a1c7a799;
+
+    color: white;
+}
+
+/* End of Specifications section */
+/* ------------------------------------------------------------------------------------ */
+/* Start of Rating&Reviews section */
+
+.rating {
+    background-color: #fff;
+    padding: 100px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+
+}
+
+.rating-reviews {
+    width: 100%;
+    padding: 60px 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 40px;
+    flex-direction: row;
+    /* background-color:aqua; */
+
+}
+
+.rating-reviews .reviews {
+    width: 70%;
+    flex-direction: column;
+
+    /* background-color: #000; */
+
+}
+
+.review {
+    width: 100%;
+    /* background-color: #1a6359; */
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid rgb(225, 225, 225);
+    border-radius: 20px;
+    margin-bottom: 30px;
+
+}
+
+.info {
+    width: 100%;
+    /* background-color: #56786c; */
+    display: flex;
+}
+
+.info .img {
+    width: 10%;
+    padding: 45px 0 0 30px;
+
+}
+
+.info img {
+    display: flex;
+    width: 100%;
+    border: 20px;
+    border-radius: 50%;
+    border: #e1e1e1 solid;
+    /* background-color: #000; */
+}
+
+.info .person-info {
+    /* background-color: #903434; */
+    width: 50%;
+    line-height: 1.7;
+    padding: 40px 0 0 10px;
+}
+
+.info .person-info h4 {
+    font-size: 18px;
+}
+
+.info .person-info p {
+    font-size: 16px;
+    padding-bottom: 3px;
+}
+
+.info .person-info .icon {
+    color: gold;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+
+}
+
+.info .person-info .icon p {
+    color: #000;
+    padding-left: 10px;
+}
+
+.info .verify {
+    padding: 40px 0 0 150px;
+    line-height: 1.5;
+}
+
+.info .verify h5 {
+    font-size: 12px;
+    background-color: #7ee08da9;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.info .verify p {
+    font-size: 14px;
+    padding: 0 0 0 20px;
+    border-radius: 20px;
+}
+
+
+.review .review-content {
+    padding: 30px 30px 40px 30px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+.reviews .more-reviews {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 0;
+
+}
+
+.reviews .more-reviews button {
+    padding: 15px;
+    border: 2px solid;
+    border-radius: 40px;
+    font-size: 16px;
+    background-color: #409181;
+    font-weight: 600;
+    color: #000;
+    transition: all 0.2s;
+}
+
+.reviews .more-reviews button:hover {
+    background-color: white;
+    color: #409181;
+}
+
+.rate {
+    width: 30%;
+    height: 100%;
+    /* background-color: red; */
+    text-align: center;
+    border: solid rgb(208, 208, 208);
+    border-radius: 10px;
+    justify-content: stretch;
+    position: sticky;
+    top: 70px;
+
+}
+
+.rate .score {
+    line-height: 1.5;
+}
+
+.rate .score h3 {
+
+    display: flex;
+    color: #000;
+    font-size: 50px;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    /* background-color:#065e45; */
+
+}
+
+.rate .score p {
+    padding-bottom: 40px;
+}
+
+.rate .score .stars {
+    color: gold;
+}
+
+.rate-chart .row {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 0 30px;
+    align-content: 0;
+    /* background-color:aqua; */
+    height: 40px;
+}
+
+.gray {
+
+    width: 70%;
+    height: 13px;
+    position: relative;
+    top: -20px;
+    border-radius: 30px;
+    background-color: rgb(202, 202, 202);
+}
+
+.rate-chart .fa-star {
+    font-size: 10px;
+    position: relative;
+    top: -2px;
+    left: -3px;
+}
+
+.rate-chart .gold {
+    height: 13px;
+    border-radius: 30px;
+    background-color: gold;
+}
+
+.rate-chart .rate1 {
+    width: 80%;
+}
+
+.rate-chart .rate2 {
+    width: 30%;
+}
+
+.rate-chart .rate3 {
+    width: 20%;
+}
+
+.rate-chart .rate4 {
+    width: 10%;
+}
+
+.rate-chart .rate5 {
+    width: 2%;
+}
+
+.rate-chart .recommend {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0 0 0;
+}
+
+.rate-chart .recommend .recommend-percent,
+.rate-chart .recommend .quality {
+    font-size: 25px;
+}
+
+.rate-chart .recommend .recommend-percent .recommend-text,
+.rate-chart .recommend .quality-text {
+    font-size: 14px;
+}
+
+/* End of Rating&Reviews section */
+/* ------------------------------------------------------------------------------------ */
+/* Start of related-product section */
+
+.related-product {
+    background-color: rgb(207, 238, 237);
+    padding: 100px 0;
+
+}
+
+.related-product .cards {
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    padding-top: 60px;
+
+}
+
+.related-product .cards .card {
+    width: calc(100% / 4 - 30px);
+    background-color: #fff;
+    border-radius: 10px;
+    border: solid rgb(243, 243, 243);
+    background-color: rgb(237, 245, 244);
+    padding: 20px;
+}
+
+.related-product .cards .card .img {
+    text-align: center;
+    position: relative;
+
+}
+
+.related-product .cards .card .img img {
+    width: 100%;
+    border: solid rgb(243, 243, 243);
+    border-radius: 20px;
+}
+
+.related-product .cards .card:hover img {
+    transform: scale(1.1);
+    transition: all 0.3s;
+}
+
+.related-product .cards .card .card-text h2 {
+    font-size: 19px;
+    color: #000;
+}
+
+.related-product .cards .card .text-cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card .text-cont .price h4 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card .text-cont .add button {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: solid rgb(233, 233, 233);
+    border-radius: 30px;
+    background-color: #409181;
+}
+
+.card .img .hint {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    z-index: 20;
+
+}
+
+.card .img .hint .card1 {
+    background-color: #7cbefb;
+    border-radius: 20px;
+}
+.card .img .hint .card2 {
+    background-color: #79cfc5;
+    border-radius: 20px;
+
+}
+.card .img .hint .card3 {
+    background-color: #f179b5;
+    border-radius: 20px;
+
+}
+.card .img .hint .card4 {
+    background-color: #f49d51;
+    border-radius: 20px;
+}
+.card .img .hint p {
+    padding: 0 10px;
+    color: #fff;
+}
+.related-button{
+    padding: 90px  0 0 0;
+    text-align: center;
+    
+}
+
+.related-button button{
+    font-size: 18px;
+    padding: 20px 30px;
+    border-radius: 40px;
+    border: solid #065e45;
+    color: #065e45;
+    transition: all 0.2s;
+}
+
+.related-button button:hover{
+   color: #fff;
+   background-color:#065e45 ;
+
+}
+
+/* End of related-product section */
+/* ------------------------------------------------------------------------------------ */
+/* Start of Footer section */
+
+.footer{
+    background-color: #1d3346;
+}
+
+.footer-cards{
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    padding: 70px 0;
+    
+}
+
+.footer-cards .card{
+    width: calc(100% / 4 - 3px);
+    color: #fff;
+     
+}
+.footer-cards .card .social-media{
+    display: flex;
+}
+
+.footer-cards .card .title h3{
+    font-size: 24px;
+    padding: 0 0 25px 0;
+}
+
+.footer-cards .card .title span{
+color: #065e45;
+}
+
+.footer-cards .card .title p{
+    font-size: 16px;
+    padding: 0 0 25px 0;
+    line-height: 1.5;
+}
+
+.footer-cards .card .title .social-media  {
+display: flex;
+gap: 0 15px;
+}
+.footer-cards .card .title .social-media button  {
+ padding: 10px;
+ border:   rgb(255, 255, 255);
+ border-radius: 7px;
+ background-color: #15395a;
+ transition: all 0.3s;
+}
+
+.footer-cards .card .title .social-media .fa-brands{
+    color: #fff;
+}
+
+.title .social-media .facebook button:hover{
+    background-color: #0c5fad;
+}
+.title .social-media .X button:hover{
+    background-color: #61bdf6;
+}
+.title .social-media .instagram button:hover{
+    background-color: rgb(246, 80, 80);
+}
+.title .social-media .youtube button:hover{
+    background-color: red;
+}
+
+.card .Products h4 ,.card .Company h4 ,
+.card .Support h4{
+    font-size: 18px;
+    font-weight: 500;
+} 
+
+
+.footer-cards .card .Products ul ,
+.card .Company ul,
+.card .Support ul{
+    transition: all 0.3s;
+    position: relative;
+    left: -40px;
+    list-style-type: none;
+   
+}
+
+
+.footer-cards .card .Products .list,
+.Company .list,
+.Support .list{
+     padding-top: 25px;
+}
+
+.footer-cards .card .Products a:hover,
+.Company a:hover,
+.Support a:hover{
+color: #fff;
+
+}
+
+.footer-cards .card .Products a ,
+.Company a,
+.Support a{
+    color: #787676; 
+    text-decoration: none;  
+    font-size: 16px;
+}
+
+.footer-cards .card .Products li,
+.Company li,
+.Support li{
+    padding: 7px 0;
+}
+
+.copyright-payment{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.copyright-payment .copyright h5{
+     font-size: 14px;
+     color: #fff;
+}
+
+.copyright-payment .payment .imgs{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.copyright-payment .payment .imgs .paypal img
+, .mastercard img ,.visa img{
+    background-color: #fff;
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px ;
+     
+}
+
+.copyright-payment .payment{
+    width: 50%;
+   display: flex;
+   justify-content: flex-end;
+    
+}
+
+/* End of Footer section elhamdullah🙂 */
+
+ 
